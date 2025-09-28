@@ -2,7 +2,9 @@
 Enable solar charching via evcc on my Volvo.
 
 Terms and Conditions
+
 Last updated: 2025-09-27
+
 THESE TERMS AND CONDITIONS (the “Terms”) GOVERN THE LIMITED PUBLICATION AND
 USE OF THE APPLICATION KNOWN AS
 evcc_VCC_App_Key_Dicker (the “Application”), WHICH IS PUBLISHED SOLELY BY AND FOR
@@ -12,6 +14,7 @@ THAT YOU ARE BOUND BY THESE TERMS. IF YOU ARE NOT
 THE OWNER OR AN AUTHORIZED REPRESENTATIVE THEREOF, YOU HAVE NO RIGHT TO
 ACCESS OR USE THE APPLICATION AND MUST CEASE
 IMMEDIATELY.
+
 1. Definitions
 For purposes of these Terms, the following capitalised terms shall have the meanings ascribed to
 them:
